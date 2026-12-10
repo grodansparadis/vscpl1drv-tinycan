@@ -27,8 +27,8 @@ Examples:
 | :----- | :---- |
 | *(empty)* | Channel A at 125 kbit/s |
 | `B;500` | Channel B at 500 kbit/s |
-| `A;250;C:\Program Files\Tiny-CAN\API\mhstcan.dll` | The library from a folder that is not on the `PATH` |
-| `A;125;/opt/tiny_can/libmhstcan.so` | The same on Linux |
+| `A;250;D:\drivers\mhstcan.dll` | The library from a folder that is not on the `PATH` |
+| `A;125;/home/me/tiny_can/libmhstcan.so` | The same on Linux |
 | `A;1000;;10000` | 1 Mbit/s and a receive queue of 10000 frames |
 
 An invalid string, a library that can not be loaded, or an interface that is
