@@ -1,0 +1,16 @@
+LIBRARY fake-mhstcan
+EXPORTS
+  CanInitDriver
+  CanDownDriver
+  CanSetOptions
+  CanDeviceOpen
+  CanDeviceClose
+  CanSetMode
+  CanSetSpeed
+  CanTransmit
+  CanReceive
+  CanReceiveGetCount
+  CanGetDeviceStatus
+  FakeGet
+  FakeSetStatus
+  FakeInject
