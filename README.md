@@ -83,7 +83,7 @@ MIT, see [LICENSE](LICENSE). Changes are listed in
 [README_CHANGES.md](README_CHANGES.md). Tiny-CAN is a trademark of MHS
 Elektronik; this driver is not made by MHS Elektronik.
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB.
 
 ## Manual as PDF
 
